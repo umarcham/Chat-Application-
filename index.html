@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Enterprise Chat Experience</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <script defer src="http://localhost:3000/socket.io/socket.io.js"></script>
+    <script defer src="script.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app-shell">
+    <aside class="sidebar">
+        <div class="brand-panel">
+            <div class="brand-mark">E</div>
+            <div>
+                <h1>Enterprise Hub</h1>
+                <p>Secure team collaboration</p>
+            </div>
+        </div>
+
+        <div class="workspace-card">
+            <div>
+                <span>Workspace</span>
+                <strong>Operations</strong>
+            </div>
+            <div class="status-chip online">Active</div>
+        </div>
+
+        <div class="sidebar-search">
+            <input type="search" placeholder="Search channels or people" aria-label="Search chat">
+        </div>
+
+        <div class="sidebar-section">
+            <h2>Channels</h2>
+            <button class="sidebar-item active"># executive</button>
+            <button class="sidebar-item"># product</button>
+            <button class="sidebar-item"># design</button>
+            <button class="sidebar-item"># all-hands</button>
+        </div>
+
+        <div class="sidebar-section contacts">
+            <h2>Today&apos;s focus</h2>
+            <div class="contact-chip">Strategy review</div>
+            <div class="contact-chip">Design sync</div>
+            <div class="contact-chip">Q2 roadmap</div>
+        </div>
+    </aside>
+
+    <main class="chat-panel">
+        <header class="panel-header">
+            <div class="chat-title">
+                <div class="group-avatar">E</div>
+                <div>
+                    <h2>Executive Briefing</h2>
+                    <p>Shared by leadership · 12 members online</p>
+                </div>
+            </div>
+            <div class="header-actions">
+                <button class="icon-button">📎</button>
+                <button class="icon-button">⚙️</button>
+                <button class="icon-button">⋮</button>
+            </div>
+        </header>
+
+        <section class="chat-body">
+            <div class="system-message">Secure messaging with enterprise-grade insights.</div>
+        </section>
+
+        <form class="chat-footer">
+            <div class="tool-row">
+                <button type="button" class="action-button">📎</button>
+                <button type="button" class="action-button">✨</button>
+            </div>
+            <div class="composer">
+                <input type="text" placeholder="Share a status update, next step, or question..." aria-label="Type a message">
+                <button type="submit" class="send-button">Send</button>
+            </div>
+        </form>
+    </main>
+</div>
+
+</body>
+</html>
