@@ -58,9 +58,9 @@ CHAT-APPLICATION/
 ## 1. Clone Repository
 
 ```bash
-git clone https://github.com/yourusername/chat-application.git
+git clone https://github.com/umarcham/Chat-Application-.git
 
-cd chat-application
+cd Chat-Application
 ```
 
 ---
